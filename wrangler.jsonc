@@ -1,0 +1,12 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "falsekillerwhales",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "falsekillerwhales.com/*", "zone_name": "falsekillerwhales.com" }
+  ],
+  "assets": {
+    "directory": "./site"
+  }
+}
